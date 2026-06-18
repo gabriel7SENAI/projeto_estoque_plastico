@@ -1,6 +1,6 @@
 // ========== DASHBOARD ==========
-export async function loadDashboard() {
-  if (!currentUser) return;
+export async function loadDashboard(user) {
+  if (!user) return;
 
   try {
     const materiais = await getDocs(collection(db, "materiais"));
